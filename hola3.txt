@@ -1,2 +1,0 @@
-Hola, mi nombre es Abel Gómez de la Fuente y estoy haciendo mi primera practica de Git
-en la fecha 2/12/2026
